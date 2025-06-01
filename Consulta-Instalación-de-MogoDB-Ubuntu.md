@@ -99,9 +99,12 @@ Despues de instalarlo se debe iniciar el servidor de Mongo y trabajar con el mis
 sudo systemctl start mongod
 ```
 
+![image](https://github.com/user-attachments/assets/75207e12-dadb-4110-afc0-ebb7d4cf2467)
+
+
 Una vez hecho estos pasos MongoDB queda disponible para el sistema.
 
-Links Informacion:
+Refenrencias:
 
 https://www.mongodb.com/es/company/what-is-mongodb
 
